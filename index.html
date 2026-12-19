@@ -234,5 +234,58 @@ const h=document.getElementById('hearts');
 h.innerHTML=Array.from({length:16},()=>`<i style="left:${Math.random()*100}%;font-size:${12+Math.random()*22}px;animation-duration:${10+Math.random()*14}s;animation-delay:-${Math.random()*20}s">♥</i>`).join('');
 }
 </script>
+<style>
+.pg{display:none}
+.pg.on{display:block;animation:pop .6s ease}
+.hero.pg.on{display:grid}
+section.pg,header.pg{min-height:100svh;padding-bottom:110px}
+section.pg{display:none;padding-top:48px}
+section.pg.on{display:flex;flex-direction:column;justify-content:center}
+section.pg.on>.wrap{width:100%}
+#cake footer{padding:30px 0 0}
+.pnav{position:fixed;bottom:0;inset-inline:0;z-index:20;display:flex;justify-content:space-between;align-items:center;gap:10px;padding:14px 16px calc(14px + env(safe-area-inset-bottom));background:linear-gradient(transparent,#1d040bee 40%)}
+.pnav button{white-space:nowrap;min-height:46px;border-radius:40px;font-weight:800;padding:10px 22px;border:2px solid var(--rose)}
+#pn{background:var(--rose);color:#fff}
+#pp{background:transparent;color:var(--blush)}
+#pp[disabled],#pn[disabled]{visibility:hidden}
+.dots{display:flex;gap:7px}
+.dots i{width:9px;height:9px;border-radius:50%;background:#ffffff33;transition:all .3s}
+.dots i.on{background:var(--rose);width:24px;border-radius:5px}
+#mus{position:fixed;top:14px;left:14px;z-index:30;width:48px;height:48px;border-radius:50%;border:2px solid var(--rose);background:#2a0710cc;color:var(--blush);font-size:20px;display:grid;place-items:center}
+#mus.off{opacity:.55}
+#mus.off::after{content:"";position:absolute;width:30px;height:2px;background:var(--blush);transform:rotate(-45deg)}
+</style>
+<nav class="pnav" aria-label="التنقل بين الصفحات"><button id="pp">السابق</button><div class="dots" id="dots"></div><button id="pn">التالي</button></nav>
+<button id="mus" class="off" aria-label="تشغيل أو إيقاف الموسيقى">♫</button>
+<script>
+{
+const P=[...document.querySelectorAll('header.hero,#letter,#album,#love,#cake')];
+const N=["افتح الخطاب","الأرشيف","تقييم الأداء","التورتة",""];
+const f=document.querySelector('footer');if(f)document.querySelector('#cake .wrap').appendChild(f);
+P.forEach(p=>p.classList.add('pg'));
+const dots=document.getElementById('dots'),pn=document.getElementById('pn'),pp=document.getElementById('pp');
+dots.innerHTML=P.map(()=>'<i></i>').join('');
+let cur=0;
+window.go=i=>{cur=Math.max(0,Math.min(P.length-1,i));P.forEach((p,j)=>p.classList.toggle('on',j===cur));[...dots.children].forEach((d,j)=>d.classList.toggle('on',j===cur));pp.disabled=cur===0;pn.disabled=cur===P.length-1;pn.textContent=(N[cur]||'')+' ←';pp.textContent='→ السابق';scrollTo(0,0)};
+pn.onclick=()=>go(cur+1);pp.onclick=()=>go(cur-1);
+const hb=document.querySelector('.hero .btn');if(hb)hb.onclick=()=>go(1);
+go(0);
+
+let ctx,gain,on=false,timer;
+const F={G4:392,A4:440,B4:493.88,C5:523.25,D5:587.33,E5:659.25,F5:698.46,G5:783.99,C3:130.81,G3:196,F3:174.61};
+const M=[["G4",.75],["G4",.25],["A4",1],["G4",1],["C5",1],["B4",2],["G4",.75],["G4",.25],["A4",1],["G4",1],["D5",1],["C5",2],["G4",.75],["G4",.25],["G5",1],["E5",1],["C5",1],["B4",1],["A4",2],["F5",.75],["F5",.25],["E5",1],["C5",1],["D5",1],["C5",3]];
+const B=[["C3",3],["G3",3],["G3",3],["C3",3],["C3",3],["F3",3],["C3",2],["G3",1],["C3",3]];
+const beat=.42;
+function note(fr,t,d,v){const o=ctx.createOscillator(),o2=ctx.createOscillator(),g=ctx.createGain();o.type='sine';o2.type='triangle';o.frequency.value=fr;o2.frequency.value=fr*2;const g2=ctx.createGain();g2.gain.value=.15;o2.connect(g2).connect(g);o.connect(g);g.connect(gain);g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(v,t+.02);g.gain.exponentialRampToValueAtTime(.001,t+Math.max(d,.5)*1.3);o.start(t);o2.start(t);o.stop(t+d*1.4+.5);o2.stop(t+d*1.4+.5)}
+function play(){let t=ctx.currentTime+.6+beat*1;M.forEach(([n,d])=>{note(F[n],t,d*beat,.32);t+=d*beat});
+ let tb=ctx.currentTime+.6+beat*2;B.forEach(([n,d])=>{note(F[n],tb,d*beat,.12);tb+=d*beat});
+ timer=setTimeout(()=>{if(on)play()},((t-ctx.currentTime)+2)*1000)}
+const mb=document.getElementById('mus');
+function start(){try{ctx=ctx||new (window.AudioContext||window.webkitAudioContext)();if(!gain){gain=ctx.createGain();gain.gain.value=.6;gain.connect(ctx.destination)}ctx.resume();if(!on){on=true;mb.classList.remove('off');play()}}catch(e){}}
+function stop(){on=false;clearTimeout(timer);mb.classList.add('off');if(ctx){ctx.close();ctx=null;gain=null}}
+mb.onclick=()=>on?stop():start();
+const en=document.getElementById('enter');if(en)en.addEventListener('click',start);
+}
+</script>
 </body>
 </html>
