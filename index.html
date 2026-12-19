@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>كل سنة وانت طيب يا صاحب العمل</title>
+<meta name="claude:search" content="صفحة هدية هزار لعيد ميلاد، مكتوبة بالعامية المصرية. فيها خطاب رسمي هزار بيتفتح، أرشيف صور بتعليقات، كروت تقييم أداء، وتورتة بشمع تطفيه. ألوان نبيتي غامق وأحمر ورد وطابع ليلي دافي.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Aref+Ruqaa:wght@700&family=Cairo:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#2a0710;--bg2:#3d0b18;--rose:#e8344e;--blush:#ffd6dc;--gold:#f6c177;--ink:#fff3f4;--mute:#f3b9c2}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.8 Cairo,system-ui,sans-serif;overflow-x:clip}
+h1,h2{font-family:"Aref Ruqaa",serif;line-height:1.15;margin:0;font-weight:700}
+h2{font-size:clamp(32px,6vw,50px);color:var(--blush)}
+section{padding:72px 18px}.wrap{max-width:1100px;margin:auto}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.hearts{position:fixed;inset:0;pointer-events:none;z-index:0;overflow:hidden}
+.hearts i{position:absolute;bottom:-40px;color:var(--rose);opacity:.35;animation:up linear infinite}
+@keyframes up{to{transform:translateY(-115vh) rotate(25deg)}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div class="hearts" id="hearts"></div>
+
+<style>
+.hero{min-height:100svh;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center;gap:36px;max-width:1150px;margin:auto;padding:40px 18px;position:relative;z-index:1}
+.hero .ph{position:relative}
+.hero img{width:100%;aspect-ratio:4/5;max-height:82svh;object-fit:cover;object-position:center;border-radius:220px 220px 26px 26px;border:6px solid var(--bg2);box-shadow:0 30px 80px #0009,0 0 0 2px var(--rose)}
+.hero .tag{position:absolute;bottom:22px;left:-10px;background:var(--rose);color:#fff;padding:8px 18px;border-radius:40px;font-weight:800;transform:rotate(-6deg);box-shadow:0 10px 30px #0007}
+.hero small{color:var(--gold);font-weight:600;font-size:18px}
+.hero h1{font-size:clamp(44px,8vw,88px);color:#fff;margin:6px 0 14px}
+.hero h1 span{color:var(--rose);display:block}
+.hero p{color:var(--mute);font-size:19px;max-width:30em;margin:0 0 26px}
+.btn{background:var(--rose);color:#fff;border:0;border-radius:50px;padding:14px 30px;font-weight:800;font-size:18px;min-height:48px;box-shadow:0 10px 30px #e8344e55;transition:transform .2s}
+.btn:hover{transform:translateY(-2px) scale(1.03)}
+@media(max-width:760px){.hero{grid-template-columns:1fr;text-align:center;padding-top:28px}.hero img{max-height:62svh}.hero p{margin-inline:auto}}
+</style>
+<header class="hero">
+  <div>
+    <small>إعلان رسمي من إدارة الموارد البشرية</small>
+    <h1>كل سنة وانت طيب <span>يا صاحب العمل</span></h1>
+    <p>رغم إن العلاقات بين الإدارة والموظفين متوترة شوية اليومين دول، الموظفة قررت تعمل هدنة مؤقتة وتحتفل بعيد ميلاد سيادتك. انزل براحتك… ومتتعودش.</p>
+    <button class="btn" onclick="document.getElementById('letter').scrollIntoView({behavior:'smooth'})">استلم المكافأة</button>
+  </div>
+  <div class="ph"><img src="1797711934427_image.png" alt="صاحب العمل على البحر"><span class="tag">المدير العام</span></div>
+</header>
+
+<style>
+#letter{background:var(--bg2);position:relative;z-index:1;text-align:center}
+.env{width:min(420px,88vw);aspect-ratio:3/2;margin:34px auto 0;position:relative;cursor:pointer;border:0;background:none;padding:0;display:block}
+.env .b{position:absolute;inset:0;background:#f7d9d0;border-radius:10px;box-shadow:0 25px 60px #0008}
+.env .f{position:absolute;inset:0;clip-path:polygon(0 0,100% 0,50% 58%);background:#efc2b8;transform-origin:top;transition:transform .7s}
+.env .s{position:absolute;top:50%;left:50%;width:62px;height:62px;margin:-36px 0 0 -31px;background:var(--rose);border-radius:50%;display:grid;place-items:center;color:#fff;transition:opacity .4s;box-shadow:0 6px 18px #0006}
+.env.o .f{transform:rotateX(180deg)}.env.o .s{opacity:0}
+.hint{color:var(--mute);margin-top:16px}
+.paper{max-width:680px;margin:28px auto 0;background:#fff8f2;color:#4a1220;border-radius:16px;padding:34px 30px;text-align:start;box-shadow:0 30px 70px #0008;display:none;font-size:18px;line-height:2.05}
+.paper.o{display:block;animation:pop .7s ease}
+.paper h3{font-family:"Aref Ruqaa",serif;font-size:32px;margin:0 0 8px;color:var(--rose)}
+.paper .sig{font-family:"Aref Ruqaa",serif;font-size:28px;color:var(--rose);text-align:end;margin:10px 0 0}
+@keyframes pop{from{opacity:0;transform:translateY(30px) scale(.96)}}
+</style>
+<section id="letter">
+  <div class="wrap">
+    <h2>خطاب رسمي (جداً)</h2>
+    <button class="env" id="env" aria-label="افتح الجواب">
+      <span class="b"></span><span class="f"></span>
+      <span class="s"><svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor"><path d="M12 21s-7.5-4.6-10-9.3C.3 8.3 2.4 4 6.4 4c2.3 0 3.8 1.4 5.6 3.5C13.8 5.4 15.3 4 17.6 4c4 0 6.1 4.3 4.4 7.7C19.5 16.4 12 21 12 21z"/></svg></span>
+    </button>
+    <p class="hint" id="hint">دوس على الظرف… ده مش إنذار متخافش</p>
+    <div class="paper" id="paper">
+      <h3>السيد صاحب العمل المحترم،</h3>
+      <p>بعد التحية والسلام والاحترام اللي انت مش مستاهله اليومين دول… أحب أبلّغ سيادتك إن النهارده عيد ميلادك، وده الشيء الوحيد اللي خلاني أعلّق الخصام مؤقتاً.</p>
+      <p>الموظفة عايزة توضّح إن الخلاف القائم لسه قائم، وإن الملف لسه مفتوح عند الشؤون القانونية، بس كل سنة وانت طيب برضه، لأن قلبي أطيب من إني أفوّت اليوم ده.</p>
+      <p>وبمناسبة عيد ميلادك، الإدارة (اللي هي أنا) قررت منحك الآتي: خصم ٥٠٪ من الزعل، وإعفاء من الرد على "انت فين؟" لمدة ٢٤ ساعة، ودعوات من القلب إن ربنا يحققلك كل اللي نفسك فيه.</p>
+      <p>ملحوظة: المكالمة اللي كانت ١١ ساعة دي محسوبة عليك ساعات إضافي، ولسه مستنية حسابها.</p>
+      <p>وأخيراً، رغم كل حاجة… لسه شايفاك أحلى صاحب عمل ممكن الواحدة تشتغل عنده، حتى من غير ما نكون اتقابلنا ولا مرة. ودي حاجة تتحسب لك.</p>
+      <p class="sig">الموظفة المظلومة</p>
+    </div>
+  </div>
+</section>
+
+<style>
+#album{position:relative;z-index:1}
+#album .top{display:flex;justify-content:space-between;align-items:end;gap:14px;flex-wrap:wrap;margin-bottom:24px}
+#album .top p{margin:6px 0 0;color:var(--mute)}
+.nav{display:flex;gap:10px}
+.nav button{width:48px;height:48px;border-radius:50%;border:2px solid var(--rose);background:transparent;color:var(--blush);font-size:22px}
+.track{display:flex;gap:20px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:16px;scrollbar-width:none}
+.track::-webkit-scrollbar{display:none}
+.card{flex:0 0 min(300px,78vw);scroll-snap-align:start;background:#fff;color:#4a1220;padding:12px 12px 16px;border-radius:6px;box-shadow:0 18px 40px #0008}
+.card:nth-child(odd){transform:rotate(-1.6deg)}.card:nth-child(even){transform:rotate(1.4deg)}
+.card img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:top;border-radius:3px;display:block}
+.card p{margin:12px 4px 0;font-weight:600;font-size:16px;line-height:1.6}
+</style>
+<section id="album">
+  <div class="wrap">
+    <div class="top">
+      <div><h2>أرشيف الشركة</h2><p>صور رسمية للمدير، مع تعليقات الموظفة</p></div>
+      <div class="nav"><button id="nx" aria-label="اللي بعدها">‹</button><button id="pv" aria-label="اللي قبلها">›</button></div>
+    </div>
+    <div class="track" id="track"></div>
+  </div>
+</section>
+
+<style>
+#love{background:var(--bg2);position:relative;z-index:1}
+#love .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(240px,100%),1fr));gap:16px;margin-top:26px}
+.tile{min-height:130px;border-radius:18px;border:2px dashed #e8344e88;background:transparent;color:var(--blush);padding:20px;font-weight:800;font-size:18px;text-align:center;transition:background .3s,color .3s}
+.tile.o{background:var(--rose);color:#fff;border-style:solid;border-color:var(--rose);font-weight:600}
+#love .sub{color:var(--mute);margin:6px 0 0}
+</style>
+<section id="love">
+  <div class="wrap">
+    <h2>تقييم الأداء السنوي</h2>
+    <p class="sub">دوس على كل كارت واعرف رأي الموظفة فيك بصراحة</p>
+    <div class="grid" id="grid"></div>
+  </div>
+</section>
+
+<style>
+#cake{text-align:center;position:relative;z-index:1}
+#cake .sub{color:var(--mute)}
+.ck{width:min(320px,80vw);margin:40px auto 0;position:relative}
+.cands{display:flex;justify-content:center;gap:26px;height:90px;align-items:end}
+.cand{width:20px;height:64px;border:0;padding:0;border-radius:5px;background:repeating-linear-gradient(45deg,#fff 0 8px,var(--blush) 8px 16px);position:relative;cursor:pointer}
+.cand::before{content:"";position:absolute;bottom:100%;left:50%;width:16px;height:26px;margin-left:-8px;border-radius:50% 50% 50% 50%/60% 60% 40% 40%;background:radial-gradient(circle at 50% 70%,#fff6c4,var(--gold) 45%,#ff7a2f);animation:fl .5s ease-in-out infinite alternate;box-shadow:0 0 22px #ffb84d}
+.cand.off::before{opacity:0;animation:none}
+@keyframes fl{to{transform:scale(.88) rotate(4deg)}}
+.tier{height:70px;border-radius:14px;background:var(--rose);position:relative}
+.tier.t1{width:78%;margin:0 auto;background:#ff7f93}
+.tier.t2{height:90px;margin-top:-4px;background:var(--rose)}
+.tier::after{content:"";position:absolute;top:0;inset-inline:0;height:18px;background:radial-gradient(circle at 10px 0,#fff 10px,transparent 11px) 0 0/20px 18px;border-radius:14px 14px 0 0}
+.plate{height:16px;background:#f3d7c9;border-radius:50%;margin:-6px -20px 0}
+.wish{display:none;max-width:620px;margin:34px auto 0;font-size:20px}
+.wish.o{display:block;animation:pop .8s ease}
+.wish b{font-family:"Aref Ruqaa",serif;font-size:clamp(34px,6vw,52px);color:var(--rose);display:block;line-height:1.3}
+.confetti{position:fixed;top:-30px;z-index:9;pointer-events:none;animation:fall linear forwards}
+@keyframes fall{to{transform:translateY(110vh) rotate(540deg)}}
+footer{text-align:center;padding:40px 18px 60px;color:var(--mute);position:relative;z-index:1}
+footer b{font-family:"Aref Ruqaa",serif;color:var(--blush);font-size:26px;font-weight:700}
+</style>
+<section id="cake">
+  <div class="wrap">
+    <h2>اتمنى أمنية وطفّي الشمع</h2>
+    <p class="sub" id="ctext">دوس على كل شمعة… ويا ريت الأمنية تكون إنك تصالحني</p>
+    <div class="ck">
+      <div class="cands" id="cands"></div>
+      <div class="tier t1"></div><div class="tier t2"></div><div class="plate"></div>
+    </div>
+    <div class="wish" id="wish">
+      <b>كل سنة وانت طيب يا مدير</b>
+      <p>أمنيتك اتسجلت عند الإدارة وهيتم الرد عليها خلال ٣ أيام عمل. وأمنيتي أنا: إن الخلاف ده يخلص، وإن عيد ميلادك الجاي نحتفل بيه وش لوش. وإلى أن يتم ذلك… الموظفة لسه بتحبك، بس متقولش لحد.</p>
+    </div>
+  </div>
+</section>
+<footer><b>مع تحيات الموظفة المظلومة</b><br>الهدية دي لا تعني إن المشكلة اتحلت. بس كل سنة وانت طيب.</footer>
+
+<script>
+const IMG={"p1": "hghf.jpeg", "p2": "y.jpeg", "p3": "hh.jpeg", "p4": "WhatsApp%20Image%202026-12-19%20at%2022.20.22.jpeg", "p5": "WhatsApp%20Image%202026-12-19%20at%2022.12.44gj.jpeg", "p6": "WhatsApp%20Image%202026-12-19%20at%2022.12.44.jpeg", "p7": "j.jpeg", "p8": "WhatsApp%20Image%202026-12-19%20at%2022.00.25j.jpeg", "p9": "WhatsApp%20Image%202026-12-19%20at%2022.00.25.jpeg", "p10": "1797711917863_image.png", "p11": "1797711934427_image.png"},POS={"p1": "50% 50%", "p9": "50% 50%", "p2": "50% 42%", "p3": "50% 30%", "p10": "50% 50%"};
+{
+const pics=[
+ ["p1","صاحب العمل في اجتماع مع البحر… واضح إن البحر مش بيرد عليه برضه"],
+ ["p2","مكالمة ١١ ساعة و١٣ دقيقة… ودي غير الوقت الإضافي"],
+ ["p10","مخبّي وشه ورا الموبايل علشان محدش يطالبه بحاجة"],
+ ["p6","المدير وهو بيتمشى في الشركة يشوف مين مش شغال"],
+ ["p3","الوش ده لما أقوله إحنا محتاجين نتكلم"],
+ ["p7","سرحان بيفكّر يعتذر ولا يكابر… اختار يكابر"],
+ ["p9","اجتماع أونلاين مع الإدارة العليا (أنا)"],
+ ["p8","بينفخ دخان كأنه في فيلم وهو أصلاً مزعّلني"],
+ ["p4","هو وأخته… وأخته أكيد في صفّي"],
+ ["p5","بيختار بدلة لاجتماع الصلح… أتمنى"]
+];
+const tr=document.getElementById('track');
+tr.innerHTML=pics.map(([f,c])=>`<figure class="card" style="margin:0"><img loading="lazy" src="${IMG[f]}" style="object-position:${POS[f]||'50% 20%'}" alt="${c}"><p>${c}</p></figure>`).join('');
+const step=d=>tr.scrollBy({left:d*(tr.firstElementChild.offsetWidth+20),behavior:'smooth'});
+document.getElementById('nx').onclick=()=>step(-1);
+document.getElementById('pv').onclick=()=>step(1);
+addEventListener('keydown',e=>{if(e.key==='ArrowLeft')step(-1);if(e.key==='ArrowRight')step(1)});
+
+const env=document.getElementById('env');
+env.onclick=()=>{env.classList.add('o');document.getElementById('hint').textContent='اقرا بتركيز، فيه امتحان بعدين';setTimeout(()=>{const p=document.getElementById('paper');p.classList.add('o');p.scrollIntoView({behavior:'smooth',block:'start'})},650)};
+
+const loves=["بيقول 'أنا مش زعلان' وهو زعلان جداً","بيرد بعد ساعتين ويقول 'كنت نايم'","عنيد بس كيوت فبيعدّي","بيعمل نفسه تقيل وهو أصلاً مستني رسالتي","صوته وهو نعسان في آخر المكالمة (دي ميزة بجد)","بيضحّكني وأنا قافشة منه، ودي خيانة","ستايله حلو، معلش لازم أعترف","صاحب العمل الوحيد اللي بقدّم له استقالتي وأرجع فيها"];
+const g=document.getElementById('grid');
+g.innerHTML=loves.map((t,i)=>`<button class="tile" data-i="${i}">♥ ${i+1}</button>`).join('');
+g.onclick=e=>{const b=e.target.closest('.tile');if(!b||b.classList.contains('o'))return;b.classList.add('o');b.textContent=loves[b.dataset.i]};
+
+const cs=document.getElementById('cands');
+cs.innerHTML='<button class="cand" aria-label="شمعة"></button>'.repeat(5);
+cs.onclick=e=>{const c=e.target.closest('.cand');if(!c)return;c.classList.add('off');
+ const left=cs.querySelectorAll('.cand:not(.off)').length;
+ document.getElementById('ctext').textContent=left?`فاضل ${left}… كمّل`:'الأمنية اتسجلت';
+ if(!left){document.getElementById('wish').classList.add('o');boom()}};
+
+function boom(){if(matchMedia('(prefers-reduced-motion:reduce)').matches)return;
+ const cols=['#e8344e','#ffd6dc','#f6c177','#fff','#ff7f93'];
+ for(let i=0;i<70;i++){const s=document.createElement('span');s.className='confetti';s.textContent=i%3?'♥':'✦';
+  s.style.cssText=`left:${Math.random()*100}vw;color:${cols[i%5]};font-size:${14+Math.random()*20}px;animation-duration:${2.5+Math.random()*2.5}s;animation-delay:${Math.random()*.8}s`;
+  document.body.appendChild(s);setTimeout(()=>s.remove(),6000)}}
+
+const h=document.getElementById('hearts');
+h.innerHTML=Array.from({length:16},()=>`<i style="left:${Math.random()*100}%;font-size:${12+Math.random()*22}px;animation-duration:${10+Math.random()*14}s;animation-delay:-${Math.random()*20}s">♥</i>`).join('');
+}
+</script>
+</body>
+</html>
