@@ -28,7 +28,7 @@ button{font:inherit;cursor:pointer}
 <style>
 .hero{min-height:100svh;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center;gap:36px;max-width:1150px;margin:auto;padding:40px 18px;position:relative;z-index:1}
 .hero .ph{position:relative}
-.hero img{width:100%;aspect-ratio:4/5;max-height:82svh;object-fit:cover;object-position:center;border-radius:220px 220px 26px 26px;border:6px solid var(--bg2);box-shadow:0 30px 80px #0009,0 0 0 2px var(--rose)}
+.hero img{display:block;margin:auto;width:min(100%,calc(82svh*.8));aspect-ratio:4/5;object-fit:cover;object-position:center;border-radius:220px 220px 26px 26px;border:6px solid var(--bg2);box-shadow:0 30px 80px #0009,0 0 0 2px var(--rose)}
 .hero .tag{position:absolute;bottom:22px;left:-10px;background:var(--rose);color:#fff;padding:8px 18px;border-radius:40px;font-weight:800;transform:rotate(-6deg);box-shadow:0 10px 30px #0007}
 .hero small{color:var(--gold);font-weight:600;font-size:18px}
 .hero h1{font-size:clamp(44px,8vw,88px);color:#fff;margin:6px 0 14px}
@@ -36,7 +36,7 @@ button{font:inherit;cursor:pointer}
 .hero p{color:var(--mute);font-size:19px;max-width:30em;margin:0 0 26px}
 .btn{background:var(--rose);color:#fff;border:0;border-radius:50px;padding:14px 30px;font-weight:800;font-size:18px;min-height:48px;box-shadow:0 10px 30px #e8344e55;transition:transform .2s}
 .btn:hover{transform:translateY(-2px) scale(1.03)}
-@media(max-width:760px){.hero{grid-template-columns:1fr;text-align:center;padding-top:28px}.hero img{max-height:62svh}.hero p{margin-inline:auto}}
+@media(max-width:760px){.hero{grid-template-columns:1fr;text-align:center;padding-top:28px}.hero img{width:min(100%,calc(62svh*.8))}.hero p{margin-inline:auto}}
 </style>
 <header class="hero">
   <div>
