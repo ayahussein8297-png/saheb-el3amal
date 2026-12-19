@@ -23,6 +23,35 @@ button{font:inherit;cursor:pointer}
 </style>
 </head>
 <body>
+<div id="intro">
+<style>
+body.lock{overflow:hidden}
+#intro{position:fixed;inset:0;z-index:50;background:radial-gradient(circle at 50% 40%,#4a0d1d,var(--bg) 70%);display:grid;place-content:center;justify-items:center;text-align:center;gap:14px;padding:24px;transition:opacity .7s}
+#intro.out{opacity:0;pointer-events:none}
+#intro small{color:var(--gold);font-weight:600;font-size:18px}
+#intro h1{font-size:clamp(34px,7vw,60px);color:#fff}
+#intro .ring{width:170px;height:170px;border-radius:50%;display:grid;place-items:center;margin:10px 0;background:conic-gradient(var(--rose) calc(var(--p)*1%),#ffffff1a 0);transition:--p 1s}
+#intro .ring b{width:146px;height:146px;border-radius:50%;background:var(--bg);display:grid;place-items:center;font:700 84px/1 "Aref Ruqaa",serif;color:var(--rose)}
+#intro p{color:var(--mute);min-height:1.8em;margin:0;font-size:18px}
+#intro .btn[hidden]{display:none}
+#intro .btn{animation:pop .6s ease}
+@keyframes pop{from{opacity:0;transform:translateY(20px) scale(.95)}}
+</style>
+<small>تنبيه من الإدارة</small>
+<h1>جاري فتح ملف صاحب العمل</h1>
+<div class="ring" id="ring" style="--p:100"><b id="cd">5</b></div>
+<p id="cdt">بنراجع الحضور والانصراف…</p>
+<button class="btn" id="enter" hidden>اتفضل ادخل يا مدير</button>
+</div>
+<script>
+{
+document.body.classList.add('lock');
+const L=["بنراجع الحضور والانصراف…","بنحسب الساعات الإضافي…","بنجهّز المكافأة…","بنعلّق الزعل مؤقتاً…","خلاص تقريباً…"];
+let n=5;const cd=document.getElementById('cd'),r=document.getElementById('ring'),t=document.getElementById('cdt'),e=document.getElementById('enter');
+const iv=setInterval(()=>{n--;if(n>0){cd.textContent=n;r.style.setProperty('--p',n*20);t.textContent=L[5-n]}else{clearInterval(iv);r.style.setProperty('--p',0);cd.textContent='♥';t.textContent='الملف جاهز';e.hidden=false;e.focus()}},1000);
+e.onclick=()=>{const i=document.getElementById('intro');i.classList.add('out');document.body.classList.remove('lock');scrollTo(0,0);setTimeout(()=>i.remove(),800)};
+}
+</script>
 <div class="hearts" id="hearts"></div>
 
 <style>
